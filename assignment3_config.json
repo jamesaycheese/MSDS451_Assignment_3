@@ -1,0 +1,26 @@
+{
+  "ASSETS": [
+    "AAPL",
+    "MSFT",
+    "KO",
+    "NVO"
+  ],
+  "BENCHMARKS": [
+    "SPY",
+    "QQQ",
+    "AGG"
+  ],
+  "START": "2010-01-01",
+  "END": null,
+  "RISK_FREE": 0.0,
+  "TXN_COST_BPS": 5,
+  "STRATEGY": "momentum",
+  "MOM_FAST": 50,
+  "MOM_SLOW": 200,
+  "MR_LOOKBACK": 20,
+  "MR_Z_ENTRY": 2.0,
+  "MR_Z_EXIT": 0.5,
+  "LONG_SHORT": false,
+  "VOL_TARGET": null,
+  "EW_PORTFOLIO": true
+}
